@@ -20,6 +20,8 @@ from pathlib import Path
 from typing import Any, Iterable
 
 
+import utils.transport
+import utils.session
 def _major_area(test_id: str) -> str:
     parts = test_id.split("/")
     return parts[0] if parts else "<unknown>"
